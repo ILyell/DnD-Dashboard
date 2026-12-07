@@ -1,0 +1,1 @@
+CREATE TABLE Light (id integer not null primary key, name string, IP string, MAC string)

@@ -1,0 +1,61 @@
+{
+   "lights": [
+      {
+         "Name": "test",
+         "IP": "192.168.0.16",
+         "MAC": "9877d53fb3e4",
+         "Color": null,
+         "WizClient": {}
+      },
+      {
+         "Name": "test1",
+         "IP": "192.168.0.247",
+         "MAC": "9877d53fb6de",
+         "Color": null,
+         "WizClient": {}
+      },
+      {
+         "Name": "test3",
+         "IP": "192.168.0.175",
+         "MAC": "9877d53059fc",
+         "Color": null,
+         "WizClient": {}
+      },
+      {
+         "Name": "test4",
+         "IP": "192.168.0.122",
+         "MAC": "9877d53fbbce",
+         "Color": null,
+         "WizClient": {}
+      },
+      {
+         "Name": "testerset",
+         "IP": "192.168.0.148",
+         "MAC": "9877d53258b2",
+         "Color": null,
+         "WizClient": {}
+      }
+   ],
+   "scenes": [
+      {
+         "test_one": [
+            {
+               "lights": [
+                  {
+                     "light_one":[
+                        { "scenes":[
+                           {
+                              "color":"",
+                              "brightness":"",
+                              "duration":""
+                           }
+                        ]
+                     }
+                     ]
+                  }
+               ]
+            }
+         ]
+      }
+   ]
+}
