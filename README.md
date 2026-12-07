@@ -1,6 +1,6 @@
 This is a work in progress program for a DnD dashboard. 
 
-The finished version will include Light discovery, sound effect controls, and scence creations. It is written primarly in Go, and is using Fyne to create a basic UI, and https://github.com/achetronic/wizgo for the basic connection and 
+The finished version will include Light discovery, sound effect controls, and scence creations. It is written primarly in Go, and is using Fyne https://github.com/fyne-io/fyne to create a basic UI, and WizGo https://github.com/achetronic/wizgo for the basic connection and 
 discovery of lights.
 
 Currently this is a heavy work in progress, only the adding of lights is finished, but the basic structure of the workflow / scene system is in place. This is a rough draft so everything is subject to change.
